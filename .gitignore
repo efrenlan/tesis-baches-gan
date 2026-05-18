@@ -1,0 +1,20 @@
+# === Entornos virtuales y gestores de paquetes ===
+.venv/
+
+# === Archivos de Weights & Biases ===
+wandb/
+
+# === Datasets locales (Tus 600 imágenes de baches) ===
+data/
+
+# === Checkpoints y Pesos del Modelo (Archivos pesados) ===
+*.pt
+*.pth
+checkpoints/
+
+# === Archivos del Sistema / Editores ===
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
